@@ -1,0 +1,36 @@
+{
+  "name": "wecom-dealer-ops",
+  "version": "1.0.2",
+  "description": "企微经销商怎么分级运营？面向企业微信（WeCom，英文检索词 wecom）/企微渠道与经销商负责人的经销商分级运营 Skill。覆盖企业微信运营中的经销商运营、经销商分级、动销率、活跃率、返利联动、经销商复盘等高频问题；输出经销商分级表、动",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-dealer-ops",
+    "plugin_name": "企业微信经销商分级运营",
+    "skill_id": "wecom-dealer-ops",
+    "skill_name": "企业微信经销商分级运营",
+    "task_label": "经销商自查"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "经销商运营",
+    "经销商分级",
+    "动销率",
+    "活跃率",
+    "返利联动",
+    "经销商复盘"
+  ]
+}
